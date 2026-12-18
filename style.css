@@ -150,6 +150,16 @@ p + .demo,
   margin-top: 20px;
 }
 
+/* Homepage: more room between projects than between lines within one. */
+.home section + section {
+  margin-top: 56px;
+}
+
+/* The intro sits closer to the first project. */
+.home #about + section {
+  margin-top: 28px;
+}
+
 .muted {
   color: var(--dim);
 }
@@ -193,6 +203,25 @@ article figcaption {
   display: block;
   width: 100%;
   height: auto;
+}
+
+/* Homepage videos: rounded like the ones in blog posts. */
+video.demo {
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+/* Square gameplay video: centered, smaller than the full-width demos. */
+.demo-square {
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Small note under a homepage demo. */
+.demo + .demo-note {
+  margin-top: 8px;
+  text-align: center;
 }
 
 /* Lists of posts: title on the left, date on the right. */
@@ -353,6 +382,27 @@ article .clips video {
 }
 
 article .clips figcaption {
+  margin-top: 8px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--dim);
+  text-align: center;
+}
+
+/* One desktop-shaped video across the full width of the article. */
+article .clip-wide {
+  margin-top: 16px;
+}
+
+article .clip-wide video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+article .clip-wide figcaption {
   margin-top: 8px;
   font-size: 12px;
   line-height: 1.5;

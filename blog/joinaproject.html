@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>joinaproject.com – Cleider Gomez</title>
+    <meta name="description" content="joinaproject.com is one place for UCI students to find people for their project, or find a project to join. How it works and what it's built with.">
+    <meta name="author" content="Cleider Gomez">
+    <link rel="canonical" href="https://cleidergomez.com/blog/joinaproject">
+
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://cleidergomez.com/blog/joinaproject">
+    <meta property="og:title" content="joinaproject.com">
+    <meta property="og:description" content="joinaproject.com is one place for UCI students to find people for their project, or find a project to join. How it works and what it's built with.">
+    <meta property="og:site_name" content="Cleider Gomez">
+    <meta property="article:published_time" content="2026-12-17">
+    <meta name="twitter:card" content="summary">
+
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="stylesheet" href="../style.css">
+    <script src="../toc.js" defer></script>
+  </head>
+
+  <body>
+    <nav class="toc">
+      <a href="#how-it-works">How It Works</a>
+      <a href="#the-stack">The Stack</a>
+    </nav>
+
+    <div class="page">
+      <header>
+        <a href="/">Cleider Gomez</a>
+        <nav>
+          <a href="/">About</a>
+          <a href="/blog/" aria-current="page">Blog</a>
+          <a href="https://github.com/cleiderg" aria-label="GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 0h6v1h-6zM3 1h10v1h-10zM2 2h12v1h-12zM1 3h3v1h-3zM5 3h6v1h-6zM12 3h3v1h-3zM1 4h3v1h-3zM6 4h4v1h-4zM12 4h3v1h-3zM0 5h4v1h-4zM12 5h4v1h-4zM0 6h3v1h-3zM13 6h3v1h-3zM0 7h3v1h-3zM13 7h3v1h-3zM0 8h3v1h-3zM13 8h3v1h-3zM0 9h4v1h-4zM12 9h4v1h-4zM0 10h6v1h-6zM10 10h6v1h-6zM1 11h2v1h-2zM4 11h2v1h-2zM10 11h5v1h-5zM1 12h3v1h-3zM10 12h5v1h-5zM2 13h4v1h-4zM10 13h4v1h-4zM3 14h3v1h-3zM10 14h3v1h-3zM5 15h1v1h-1zM10 15h1v1h-1z"/></svg></a>
+          <a href="https://www.linkedin.com/in/cleidergomez/" aria-label="LinkedIn"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 0h14v1h-14zM0 1h16v1h-16zM0 2h16v1h-16zM0 3h3v1h-3zM5 3h11v1h-11zM0 4h3v1h-3zM5 4h11v1h-11zM0 5h16v1h-16zM0 6h3v1h-3zM5 6h2v1h-2zM10 6h6v1h-6zM0 7h3v1h-3zM5 7h2v1h-2zM12 7h4v1h-4zM0 8h3v1h-3zM5 8h2v1h-2zM9 8h2v1h-2zM13 8h3v1h-3zM0 9h3v1h-3zM5 9h2v1h-2zM9 9h3v1h-3zM13 9h3v1h-3zM0 10h3v1h-3zM5 10h2v1h-2zM9 10h3v1h-3zM13 10h3v1h-3zM0 11h3v1h-3zM5 11h2v1h-2zM9 11h3v1h-3zM13 11h3v1h-3zM0 12h3v1h-3zM5 12h2v1h-2zM9 12h3v1h-3zM13 12h3v1h-3zM0 13h16v1h-16zM0 14h16v1h-16zM1 15h14v1h-14z"/></svg></a>
+          <a href="/resume.pdf" target="_blank" rel="noopener" aria-label="Resume (PDF)"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 0h8v1h-8zM2 1h8v1h-8zM11 1h1v1h-1zM2 2h8v1h-8zM11 2h2v1h-2zM2 3h8v1h-8zM11 3h3v1h-3zM2 4h12v1h-12zM2 5h12v1h-12zM2 6h2v1h-2zM12 6h2v1h-2zM2 7h12v1h-12zM2 8h2v1h-2zM12 8h2v1h-2zM2 9h12v1h-12zM2 10h2v1h-2zM12 10h2v1h-2zM2 11h12v1h-12zM2 12h2v1h-2zM9 12h5v1h-5zM2 13h12v1h-12zM2 14h12v1h-12zM2 15h12v1h-12z"/></svg></a>
+        </nav>
+      </header>
+
+      <article>
+        <h1>joinaproject.com</h1>
+        <time class="muted" datetime="2026-12-17">Dec 17, 2026</time>
+
+        <p><a href="https://joinaproject.com">joinaproject.com</a> is a project board for students at UCI. Right now there's no central place to find students for your project, or to find a project to join. Students post on Discord, Reddit and Facebook instead, but those posts get buried under other topics and only reach the people already in those groups. A project board solves this by giving every student at a university one place to post their own projects and browse everyone else's.</p>
+
+        <p>I noticed this gap while working on my personal projects, when I wanted a place to post my ideas. For one of them I wanted to work with a designer, and with joinaproject I can post the project and say that's who I'm looking for.</p>
+
+        <h2 id="how-it-works">How It Works</h2>
+        <p>Anyone can browse projects without an account. To post or join one you sign in with your UCI email and a 6-digit code; there are no passwords. Limiting it to UCI emails cuts down on spam and means everyone is close enough to meet in person.</p>
+        <p>To post a project you give it a title, a short description, and pick who you're looking for, such as a developer, designer or writer. You can also add skills, and mark if it's for a class or a competition. It doesn't have to be technical; it could be a film, research or a club event.</p>
+        <p>When someone finds a project they like, they click "I'm interested" and write a short note on why they'd be a good fit. The poster gets an email and can reply, which opens a chat between the two of them. Each person only gets 5 messages. The chat is there to see if you're a good fit, not to replace Discord or iMessage. Either person can choose to share their contact info and continue the conversation there.</p>
+        <p>From there the poster can add them to the team. Once they have everyone they need, they mark the project as "Team found" and it's taken off the board, so people aren't browsing projects that are already full.</p>
+        <div class="clips">
+          <figure>
+            <video src="../media/joinaproject/post-light.mp4" poster="../media/joinaproject/post-light.jpg" width="780" height="1536" autoplay muted loop playsinline aria-label="Light mode: filling in the post form for a roommate budget app, picking Designer and figma, and posting it"></video>
+            <figcaption>Posting a project, in light mode</figcaption>
+          </figure>
+          <figure>
+            <video src="../media/joinaproject/join-dark.mp4" poster="../media/joinaproject/join-dark.jpg" width="780" height="1536" autoplay muted loop playsinline aria-label="Dark mode: a designer says they're interested, the poster replies, they chat, the designer is added to the team and the project is marked Team found"></video>
+            <figcaption>From "I'm interested" to "Team found", in dark mode</figcaption>
+          </figure>
+        </div>
+        <figure class="clip-wide">
+          <video src="../media/joinaproject/join-desktop.mp4" poster="../media/joinaproject/join-desktop.jpg" width="1600" height="1000" autoplay muted loop playsinline aria-label="Desktop, light mode: browsing Creative Arts projects, opening a short documentary, and sending a note with I'm interested"></video>
+          <figcaption>Finding a project to join on desktop, in light mode</figcaption>
+        </figure>
+        <p class="muted">Demos with sample projects.</p>
+
+        <p>Clubs, labs and campus programs can also get a verified page and post projects as a group.</p>
+
+        <h2 id="the-stack">The Stack</h2>
+        <pre><code>Server: Node.js, Express
+Pages: EJS, plain CSS and JavaScript
+Database: SQLite
+Email: Resend
+Host: Render, Cloudflare for the domain</code></pre>
+        <p>I kept this as simple as possible. The site is mostly lists, forms and short messages, so it didn't need a front-end framework or a build step. SQLite is a single file on the same server, so there's no separate database to pay for or manage. It costs about $7.25 a month to run, plus the domain.</p>
+      </article>
+    </div>
+  </body>
+</html>
